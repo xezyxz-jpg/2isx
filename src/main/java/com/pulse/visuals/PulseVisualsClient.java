@@ -11,9 +11,9 @@ import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public class PulseVisualsClient implements ClientModInitializer {
-    public static final Logger LOGGER = LoggerFactory.getLogger("PulseVisuals");
-    public static final String MOD_ID = "pulsevisuals";
+public class XDvisualsClient implements ClientModInitializer {
+    public static final Logger LOGGER = LoggerFactory.getLogger("XDvisuals");
+    public static final String MOD_ID = "xdvisuals";
 
     private static HitParticleRenderer hitParticleRenderer;
     private static TargetHUD targetHUD;
@@ -23,7 +23,7 @@ public class PulseVisualsClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        LOGGER.info("Initializing PulseVisuals...");
+        LOGGER.info("Initializing XDvisuals...");
 
         // Initialize renderers
         hitParticleRenderer = new HitParticleRenderer();
@@ -36,7 +36,7 @@ public class PulseVisualsClient implements ClientModInitializer {
         ClientTickEvents.END_CLIENT_TICK.register(eventHandler::onClientTick);
         WorldRenderEvents.END.register(eventHandler::onWorldRenderEnd);
 
-        LOGGER.info("PulseVisuals initialized successfully!");
+        LOGGER.info("XDvisuals initialized successfully!");
     }
 
     public static HitParticleRenderer getHitParticleRenderer() {
