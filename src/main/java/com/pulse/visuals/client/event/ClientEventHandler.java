@@ -1,6 +1,6 @@
 package com.pulse.visuals.client.event;
 
-import com.pulse.visuals.PulseVisualsClient;
+import com.pulse.visuals.XDvisualsClient;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderContext;
 import net.minecraft.client.MinecraftClient;
 
@@ -17,10 +17,10 @@ public class ClientEventHandler {
         }
 
         // Update target HUD every tick
-        PulseVisualsClient.getTargetHUD().updateTarget(client.player);
+        XDvisualsClient.getTargetHUD().updateTarget(client.player);
 
         // Update trajectory prediction for projectiles
-        PulseVisualsClient.getTrajectoryRenderer().update(client.world, client.player);
+        XDvisualsClient.getTrajectoryRenderer().update(client.world, client.player);
     }
 
     public void onWorldRenderEnd(WorldRenderContext context) {
@@ -30,8 +30,8 @@ public class ClientEventHandler {
         }
 
         // Render all visual effects
-        PulseVisualsClient.getHitParticleRenderer().render(context);
-        PulseVisualsClient.getDamageNumberRenderer().render(context);
-        PulseVisualsClient.getTrajectoryRenderer().render(context);
+        XDvisualsClient.getHitParticleRenderer().render(context);
+        XDvisualsClient.getDamageNumberRenderer().render(context);
+        XDvisualsClient.getTrajectoryRenderer().render(context);
     }
 }
