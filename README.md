@@ -5,7 +5,7 @@
 [![Java](https://img.shields.io/badge/Java-21%2B-orange)]()
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-XDvisuals — это мод для Minecraft 1.21.4 на базе Fabric, который добавляет визуальные эффекты для PvP, вдохновленный мотором [XDvisuals](https://www.curseforge.com/minecraft/mods/pulse-visuals).
+XDvisuals — это мод для Minecraft 1.21.4 на базе Fabric, который добавляет визуальные эффекты для PvP, который объединяет визуальные PvP-эффекты под брендом XDvisuals.
 
 ## 🎨 Основные возможности
 
