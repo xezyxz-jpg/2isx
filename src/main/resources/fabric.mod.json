@@ -1,26 +1,21 @@
 {
   "schemaVersion": 1,
-  "id": "pulsevisuals",
+  "id": "xdvisuals",
   "version": "${version}",
-  "name": "Pulse Visuals",
-  "description": "PvP visual effects mod for Minecraft - adds hit particles, target HUD, damage indicators, critical effects, and trajectory prediction",
-  "authors": [
-    "Your Name"
-  ],
+  "name": "XDvisuals",
+  "description": "XDvisuals PvP visual effects for Minecraft 1.21.4: hit particles, target HUD, damage indicators, critical effects, and trajectory prediction.",
+  "authors": ["xezyxz-jpg"],
   "contact": {
-    "homepage": "https://github.com/Lopata12958/PulseVisuals",
-    "sources": "https://github.com/Lopata12958/PulseVisuals"
+    "homepage": "https://github.com/xezyxz-jpg/2isx",
+    "sources": "https://github.com/xezyxz-jpg/2isx"
   },
+  "icon": "assets/xdvisuals/icon.png",
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
-    "client": [
-      "com.pulse.visuals.PulseVisualsClient"
-    ]
+    "client": ["com.pulse.visuals.PulseVisualsClient"]
   },
-  "mixins": [
-    "pulsevisuals.mixins.json"
-  ],
+  "mixins": ["xdvisuals.mixins.json"],
   "depends": {
     "fabricloader": ">=0.16.9",
     "minecraft": "~1.21.4",
