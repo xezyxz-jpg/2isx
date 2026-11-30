@@ -1,11 +1,11 @@
-# Pulse Visuals
+# XDvisuals
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.4-brightgreen)]()
 [![Fabric](https://img.shields.io/badge/Fabric-Loader-blue)]()
 [![Java](https://img.shields.io/badge/Java-21%2B-orange)]()
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-Pulse Visuals — это мод для Minecraft 1.21.4 на базе Fabric, который добавляет визуальные эффекты для PvP, вдохновленный мотором [Pulse Visuals](https://www.curseforge.com/minecraft/mods/pulse-visuals).
+XDvisuals — это мод для Minecraft 1.21.4 на базе Fabric, который добавляет визуальные эффекты для PvP, вдохновленный мотором [XDvisuals](https://www.curseforge.com/minecraft/mods/pulse-visuals).
 
 ## 🎨 Основные возможности
 
@@ -53,8 +53,8 @@ Pulse Visuals — это мод для Minecraft 1.21.4 на базе Fabric, к
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/Lopata12958/PulseVisuals.git
-cd PulseVisuals
+git clone https://github.com/Lopata12958/XDvisuals.git
+cd XDvisuals
 ```
 
 ### 2. Сборка проекта
@@ -67,7 +67,7 @@ cd PulseVisuals
 ./gradlew build
 ```
 
-Локация собранного JAR файла: `build/libs/pulsevisuals-1.0.0.jar`
+Локация собранного JAR файла: `build/libs/xdvisuals-1.0.0.jar`
 
 ### 3. Установка мода
 
@@ -78,10 +78,10 @@ cd PulseVisuals
 ## 📁 Структура проекта
 
 ```
-PulseVisuals/
+XDvisuals/
 ├── src/main/
 │   ├── java/com/pulse/visuals/
-│   │   ├── PulseVisualsClient.java          # Главная точка входа
+│   │   ├── XDvisualsClient.java          # Главная точка входа
 │   │   ├── client/
 │   │   │   ├── event/
 │   │   │   │   └── ClientEventHandler.java  # Обработчик событий
@@ -101,7 +101,7 @@ PulseVisuals/
 │   │       └── WorldRendererMixin.java
 │   └── resources/
 │       ├── fabric.mod.json                   # Метаданные мода
-│       └── pulsevisuals.mixins.json         # Конфигурация миксинов
+│       └── xdvisuals.mixins.json         # Конфигурация миксинов
 ├── gradle.properties                         # Версии зависимостей
 ├── build.gradle                              # Конфигурация сборки
 └── README.md                                 # Этот файл
@@ -109,12 +109,12 @@ PulseVisuals/
 
 ## 🔧 Основные компоненты
 
-### PulseVisualsClient
+### XDvisualsClient
 
 Главная точка входа мода. Инициализирует все рендеры и обработчики событий.
 
 ```java
-public class PulseVisualsClient implements ClientModInitializer {
+public class XDvisualsClient implements ClientModInitializer {
     public void onInitializeClient() {
         // Инициализация всех визуальных компонентов
     }
@@ -176,21 +176,21 @@ public static int DAMAGE_NUMBER_LIFETIME = 40;
 ### Добавление Hit Particles
 
 ```java
-PulseVisualsClient.getHitParticleRenderer()
+XDvisualsClient.getHitParticleRenderer()
     .addHitParticle(position, isCritical);
 ```
 
 ### Добавление Damage Numbers
 
 ```java
-PulseVisualsClient.getDamageNumberRenderer()
+XDvisualsClient.getDamageNumberRenderer()
     .addDamageNumber(position, damage, isCritical);
 ```
 
 ### Работа с Target HUD
 
 ```java
-TargetHUD targetHUD = PulseVisualsClient.getTargetHUD();
+TargetHUD targetHUD = XDvisualsClient.getTargetHUD();
 if (targetHUD.hasTarget()) {
     float health = targetHUD.getTargetHealth();
     String name = targetHUD.getTargetName();
@@ -203,14 +203,14 @@ if (targetHUD.hasTarget()) {
 
 1. Создайте новый класс в папке `client/visual/`
 2. Наследуйте от базовых классов частиц/эффектов
-3. Добавьте инициализацию в `PulseVisualsClient.java`
+3. Добавьте инициализацию в `XDvisualsClient.java`
 4. Зарегистрируйте рендеринг в `ClientEventHandler.java`
 
 ### Создание миксинов
 
 1. Создайте класс, аннотированный `@Mixin`
 2. Используйте `@Inject` для внедрения кода
-3. Зарегистрируйте в `pulsevisuals.mixins.json`
+3. Зарегистрируйте в `xdvisuals.mixins.json`
 
 ## 📝 Примеры
 
@@ -270,12 +270,12 @@ ClientTickEvents.END_CLIENT_TICK.register(client -> {
 ## 🙏 Благодарности
 
 - Спасибо сообществу Fabric за превосходный фреймворк
-- Вдохновение от оригинального Pulse Visuals мода
+- Проект XDvisuals
 - Все контрибьюторы проекта
 
 ## 🔗 Ссылки
 
-- [GitHub Repository](https://github.com/Lopata12958/PulseVisuals)
+- [GitHub Repository](https://github.com/Lopata12958/XDvisuals)
 - [Fabric Documentation](https://fabricmc.net/)
 - [Minecraft Wiki](https://minecraft.wiki/)
 - [Java 21 Documentation](https://docs.oracle.com/en/java/javase/21/)
